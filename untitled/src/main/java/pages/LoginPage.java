@@ -10,7 +10,7 @@ public class LoginPage {
     private final SelenideElement usernameInput = $("#userName");
     private final SelenideElement passwordInput = $("#password");
     private final SelenideElement loginButton = $("#login");
-    private final SelenideElement userNameLabel = $("#userName-value"); // После логина
+    private final SelenideElement userNameLabel = $("#userName-value");
 
     public void openLoginPage() {
         logger.info("Открываем страницу логина");
